@@ -15,5 +15,8 @@
     "nextjs",
     "ai-assisted",
     "tododeia"
-  ]
+  ],
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
 }
